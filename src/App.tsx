@@ -146,12 +146,13 @@ function App() {
           alt="React logo"
         />
       </div>
-      <h1>Vite + React</h1>
-      <div className="card">
+      <h1>interactjs + perfect-freehand</h1>
+
+      {/* <div className="card">
         <button onClick={() => setCount((count) => count + 1)}>
           count is {count}
         </button>
-      </div>
+      </div> */}
       <svg
         ref={svgRef}
         onPointerDown={handlePointerDown}
@@ -159,10 +160,11 @@ function App() {
         onPointerUp={handlePointerUp}
         style={{
           width: "600px",
-          height: "800px",
+          height: "400px",
           touchAction: "none",
           border: "dashed 2px white",
           position: "relative",
+
         }}
         viewBox="0 0 800 600"
       >
@@ -170,7 +172,7 @@ function App() {
           <path
             key={i}
             d={getPathData(pts)}
-            stroke="black"
+            stroke="white"
             fill="none"
             strokeWidth={2}
           />
@@ -178,13 +180,14 @@ function App() {
         {points.length > 0 && (
           <path
             d={getPathData(points)}
-            stroke="red"
+            stroke="royalBlue"
             fill="none"
             strokeWidth={2}
           />
         )}
         {/* {points && <path d={pathData} />} */}
       </svg>
+      <p style={{ fontSize: "20px", color: "#bbbbbb" }}>MOVE vite & react icons or DRAW into the board</p>
     </>
   );
 }
